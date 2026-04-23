@@ -29,5 +29,6 @@ docs/
 
 ## Quick Links
 
+- [Novel Contribution & Evaluation Plan](docs/novel-contribution.md)
 - [Research Plan](docs/research-plan.md)
 - [Related Work Index](docs/related-work/index.md)
