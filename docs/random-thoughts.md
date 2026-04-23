@@ -1,0 +1,3 @@
+# Random Thoughts
+
+- **BPE and Zipf's Law of Meaning (Polysemy vs. Embedding Capacity):** Zipf observed that the most frequent words tend to have the most meanings. If we assume this phenomenon applies to the subword level, BPE naturally creates a massive imbalance: highly frequent, short subwords are heavily polysemantic, while less frequent, longer subwords have very specific, narrow meanings. However, standard transformer architectures assign the exact same embedding dimension to every token in the vocabulary. This is fundamentally suboptimal—we are forcing highly overloaded, polysemantic subwords to compress all their potential meanings and contexts into the exact same vector space capacity as highly specific, unambiguous subwords.
